@@ -1,0 +1,238 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #b1b1b1;
+    color: #000;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 200;
+}
+
+header .logo {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+header nav a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+}
+
+header nav a:hover {
+    opacity: 0.6;
+}
+
+/* Main spacing */
+main {
+    padding-top: 120px;
+}
+
+/* Tools */
+.tools-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.tools-section h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.tools-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tool-card {
+    background: #fff;
+    padding: 16px 22px;
+    border-radius: 14px;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    opacity: 0;
+    transform: translateY(25px) scale(0.95);
+    transition: 0.6s ease;
+}
+
+.tool-card.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.tool-card:hover {
+    transform: translateY(-6px) scale(1.05);
+}
+
+.tool-card img {
+    width: 80px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* Projects */
+.last-projects {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.last-projects h2 {
+    font-size: 26px;
+    margin-bottom: 35px;
+}
+
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.project-card {
+    background: #000;
+    padding: 10px;
+    border-radius: 16px;
+    opacity: 0;
+    transform: translateY(35px) scale(0.9);
+    transition: 0.7s ease;
+}
+
+.project-card.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.project-card img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.project-card img:hover {
+    transform: scale(1.05);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+}
+
+.modal-content {
+    display: block;
+    margin: auto;
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 12px;
+    margin-top: 5%;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #1e1e1e;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Social Icons */
+.footer-socials {
+    margin-bottom: 20px;
+}
+
+.footer-socials a {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.footer-socials img {
+    width: 22px;
+    height: 22px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-socials img:hover {
+    transform: scale(1.2);
+    opacity: 0.85;
+}
+
+/* Footer Navigation */
+.footer-nav {
+    margin-bottom: 20px;
+}
+
+.footer-nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ffffff;
+}
+
+/* Footer Name */
+.footer-name {
+    font-size: 13px;
+    color: #666;
+}
+
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}

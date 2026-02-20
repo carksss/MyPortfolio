@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery Portfolio</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+ 
+
+<header>
+    <div class="logo">Carl Hermosa</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+
+    <div class="gallery">
+        <img src="gallery/Gallert1.jpg" alt="Photo 1" onclick="openImage(this)">
+        <img src="gallery/Gallert2.JPG" alt="Photo 2" onclick="openImage(this)">
+        <img src="gallery/Gallert3.JPG" alt="Photo 3" onclick="openImage(this)">
+        <img src="gallery/Gallert4.png" alt="Photo 4" onclick="openImage(this)">
+        <img src="gallery/Gallert5.jpeg" alt="Photo 5" onclick="openImage(this)">
+        <img src="gallery/Gallert.jpeg" alt="Photo 6" onclick="openImage(this)">
+        <img src="gallery/Gallert7.PNG" alt="Photo 7" onclick="openImage(this)">
+        <img src="gallery/gallert8.jpg" alt="Photo 8" onclick="openImage(this)">
+        <img src="image/Profile.jpg" alt="Photo 9" onclick="openImage(this)">
+        <img src="image/about.png" alt="Photo 10" onclick="openImage(this)">
+        <img src="image/Resume.png" alt="Photo 10" onclick="openImage(this)">
+        <img src="image/about.jpg" alt="Photo 10" onclick="openImage(this)">
+
+
+    </div>
+
+<!-- POPUP VIEWER -->
+<div id="imagePopup" class="popup" onclick="closePopup()">
+    <img id="popupImg">
+</div>
+
+   
+<footer class="site-footer">
+    <div class="footer-content">
+
+        <!-- Social Icons -->
+        <div class="footer-socials">
+    <a href="https://www.facebook.com/carldavid.nitullanohermosa" target="_blank">
+        <img src="icon/Faceebook.png" alt="Facebook">
+    </a>
+
+    <a href="https://www.instagram.com/_caxxrl/" target="_blank">
+        <img src="icon/ig.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.tiktok.com/" target="_blank">
+        <img src="icon/tiktok.png" alt="TikTok">
+    </a>
+</div>
+
+
+        <!-- Footer Nav -->
+        <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="resume.html">Resume</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Name -->
+        <p class="footer-name">
+            &copy; 2025 <strong>Carl Hermosa</strong>
+        </p>
+
+    </div>
+</footer>
+
+    <script src="gallery.js"></script>
+
+
+</body>
+</html>

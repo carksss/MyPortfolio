@@ -1,0 +1,318 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #b1b1b1;
+    color: #000000;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 200;
+}
+
+header .logo {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+header nav a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+header nav a:hover {
+    opacity: 0.6;
+}
+/* MAIN */
+main {
+    padding-top: 130px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+/* RESUME CARD */
+.card {
+    background: #fff;
+    border-radius: 22px;
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 26px 55px rgba(0,0,0,.18);
+}
+
+.card-left {
+    display: flex;
+    align-items: center;
+}
+
+.card-left img {
+    width: 230px;
+    border-radius: 18px;
+    box-shadow: 0 14px 28px rgba(0,0,0,.25);
+    transition: transform .3s ease;
+}
+
+.card-left img:hover {
+    transform: scale(1.04);
+}
+
+.card-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.download-btn {
+    background: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.download-btn:hover {
+    transform: translateY(-2px);
+    opacity: .85;
+}
+
+.meta-info {
+    display: flex;
+    gap: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+.summary {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* SKILLS */
+/* ========================= */
+.skills, .education {
+    background: #fff;
+    border-radius: 22px;
+    margin-top: 40px;
+    box-shadow: 0 14px 32px rgba(0,0,0,.12);
+}
+
+.skills h3, .education h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.skills-grid {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.skill-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.skill {
+    margin-bottom: 22px;
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+/* Skill Bar */
+.bar {
+    height: 12px;
+    background: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bar span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right, #000, #444);
+    border-radius: 20px;
+    animation: fill 1.6s ease forwards;
+}
+
+@keyframes fill {
+    to { width: var(--width); }
+}
+
+/* ========================= */
+/* EDUCATION */
+/* ========================= */
+.edu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.edu-card {
+    background: #f6f6f6;
+    padding: 26px;
+    border-radius: 18px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.edu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,.15);
+}
+
+.edu-card h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.edu-card p {
+    font-size: 14px;
+    color: #444;
+}
+
+.edu-card span {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #666;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card-top {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .meta-info {
+        justify-content: center;
+    }
+}
+main {
+    padding-top: 130px;
+}
+
+.site-footer {
+    background-color: #1e1e1e;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Social Icons */
+.footer-socials {
+    margin-bottom: 20px;
+}
+
+.footer-socials a {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.footer-socials img {
+    width: 22px;
+    height: 22px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-socials img:hover {
+    transform: scale(1.2);
+    opacity: 0.85;
+}
+
+/* Footer Navigation */
+.footer-nav {
+    margin-bottom: 20px;
+}
+
+.footer-nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ffffff;
+}
+.site-footer {
+    background-color: #1e1e1e;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 80px; /* ✅ SPACE BEFORE FOOTER */
+}
+
+
+/* Footer Name */
+.footer-name {
+    font-size: 13px;
+    color: #666;
+}
